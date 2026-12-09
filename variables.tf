@@ -35,12 +35,12 @@ variable "ssh_become" {
 
 variable "node_version" {
   type        = string
-  default     = "26.13.1"
-  description = "Node.js release to install, such as \"26.13.1\". Change checksums with it."
+  default     = "26.15.0"
+  description = "Node.js release to install, such as \"26.15.0\". Change checksums with it."
 
   validation {
     condition     = can(regex("^[0-9]+\\.[0-9]+\\.[0-9]+$", var.node_version))
-    error_message = "node_version must look like \"26.13.1\", without a leading v."
+    error_message = "node_version must look like \"26.15.0\", without a leading v."
   }
 }
 
@@ -48,8 +48,8 @@ variable "checksums" {
   type        = map(string)
   description = "SHA-256 of the linux-x64 and linux-arm64 .tar.gz tarballs, from the release's SHASUMS256.txt. Change these with node_version."
   default = {
-    x64   = "518674de2b621728a5e4486f5fb3b7d2900bb3cc4aa97969edaa463db99f9778"
-    arm64 = "80a330b35415382878df18d41afbd106ea89bfb3be0087d6608e289a14c5cc7d"
+    x64   = "a531f5c08156828506cb0db029ef0ed4c4411482a2961763bcb1408ff2dbc0c0"
+    arm64 = "7fee839b2ac4e5f1ed4cf56c2e484b317e9ca8e06b7829fa10ba465a98251e67"
   }
 
   validation {
