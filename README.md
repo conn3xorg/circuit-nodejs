@@ -36,13 +36,13 @@ To try it on a throwaway container first, see [examples/local](examples/local).
 
 ### Changing the release
 
-`node_version` and `checksums` move together. Take both tarballs' lines from the release's `SHASUMS256.txt`, such as https://nodejs.org/dist/v24.22.2/SHASUMS256.txt:
+`node_version` and `checksums` move together. Take both tarballs' lines from the release's `SHASUMS256.txt`, such as https://nodejs.org/dist/v24.24.0/SHASUMS256.txt:
 
 ```hcl
-node_version = "24.22.2"
+node_version = "24.24.0"
 checksums = {
-  x64   = "<SHA-256 of node-v24.22.2-linux-x64.tar.gz>"
-  arm64 = "<SHA-256 of node-v24.22.2-linux-arm64.tar.gz>"
+  x64   = "<SHA-256 of node-v24.24.0-linux-x64.tar.gz>"
+  arm64 = "<SHA-256 of node-v24.24.0-linux-arm64.tar.gz>"
 }
 ```
 
